@@ -1,50 +1,58 @@
 Step 1 - Do it yourself
 
-    Write pseudocode for a function that checks if a string is a palindrome.
+ # 1: Write pseudocode for a function that checks if a string is a palindrome.
 
-Ans:
+# Ans:
   START
-  INPUT text
-  REVERSE text
+  
+  FUNCTION is_palindrome(string)
 
-  IF original tex equals revertsed text
-    PRINT "It is a Palindrome"
-  Else
-    PRINT "It is not a Palindrome"
-  END IF
+   SET length = length of the string
+   FOR i from 0 to (length // 2)
+    IF string[i] is NOT equal to string[length -i -1] THEN
+       RETURN False
+    END IF
+   END FOR
+
+   RETURN True
+  
+  END FUNCTION
+
   END
 
 
-    Implement your solution in Python.
+ # 2: Implement your solution in Python.
 
-Ans:
+# Ans:
 
- def is_palindrome(text):
+ def is_palindrome(string):
 
-    length = len(text)
+    length = len(string)
 
     for i in range(0, length//2):
-      if (text[i] != text[length -i-1]):
+      if (string[i] != string[length -i-1]):
         return False
 
     return True
 
-    Test with examples like "racecar", "hello", and "A man a plan a canal Panama".
 
-Ans: 
-  string1 = "racecar"
 
-  print(is_palindrome(string1))
 
-  string2 = "hello"
+#  3: Test with examples like "racecar", "hello", and "A man a plan a canal Panama".
 
-  print(is_palindrome(string2))
+# Ans: 
+  def main():
 
-  string3 = "A man a plan a canal Panama"
+    string1 = "racecar"
+    print(is_palindrome(string1))
+    string2 = "hello"
+    print(is_palindrome(string2))
+    string3 = "A man a plan a canal Panama"
+    print(is_palindrome(string3))
 
-  print(is_palindrom(string3))
+main()
 
-    Add comments explaining your reasoning.
+# 4: Add comments explaining your reasoning.
 
 #def is_palindrome(text): is a function declation, we are declaring a function is_palindrome that has argument text (string)
 

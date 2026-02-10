@@ -1,4 +1,4 @@
-I will use AI when:
+# I will use AI when:
 
     I have tried solving a problem myself.
 
@@ -6,7 +6,7 @@ I will use AI when:
 
     I want to explore alternative approaches.
 
-I will NOT use AI when:
+# I will NOT use AI when:
 
     I haven't tried the problem on my own.
 
@@ -14,7 +14,7 @@ I will NOT use AI when:
 
     I am still learning fundamental concepts.
 
-I know I'm using AI fairly when:
+# I know I'm using AI fairly when:
 
     I can explain my code without AI's help.
 
@@ -22,4 +22,6 @@ I know I'm using AI fairly when:
 
     I feel more confident in my own understanding.
 
-Sign and date your contract.
+ **Halifa Rabiu Ibrahim**
+  *Fellow, Learn2Earn NG*
+   February 10, 2026
