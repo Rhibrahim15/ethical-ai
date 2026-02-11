@@ -54,18 +54,23 @@ main()
 
 # 4: Add comments explaining your reasoning.
 
-#def is_palindrome(text): is a function declation, we are declaring a function is_palindrome that has argument text (string)
+# Ans:
+
+#def is_palindrome(string): is a function declation, we are declaring a function is_palindrome that has argument string
 
 #length = len(text) this indicates the length of the text (string)
 
-#for i in range(0, length//2): this loops through the code and divide it by 2
+#for i in range(0, length//2): this loops through the code and divide it into 2 without the remainder
+
 #if (text[i] != text[length -i-1]): if the code was divided into 2 and the length of the right hand side is not equal to that of the left hand side
+
 #return False it will return false saying this is not apalindrome
+
 #else it will return true, meaning that the given string is palindrome
 
-Step 2 - Use AI to learn
+# Step 2 - Use AI to learn
 
-Now that your function works, use AI to go deeper:
+## Now that your function works, use AI to go deeper:
 "I wrote a palindrome function. Here's my code:
 [insert your code]
 
@@ -73,7 +78,7 @@ What's the time complexity?
 What edge cases might I miss?
 Are there better approaches?
 
-Ans:
+# Ans:
 Here is what I got from the AI
 
 ## Time complexity
@@ -208,17 +213,20 @@ Handles:
 
 
 
-Step 3 - Reflection
+# Step 3 - Reflection
 
-    What did you learn from solving it before asking AI?
-Ans:
- most of the problems need to be understood, so when you understand the problem you got half of it answered.
- I also learnt that breaking down the problem or writing a psedo code can you write the code
+   ## What did you learn from solving it before asking AI?
 
-    How is your understanding different now?
-Ans:
+# Ans:
+ most of the problems need to be **understood**, so when you understand the problem **you got half of it answered**.
+ I also learnt that breaking down the problem or writing a psedo code can help you write the code
+
+  ## How is your understanding different now?
+
+# Ans:
  You can use AI to learn, explore, and deepen your undertstanding. 
 
-    Could you now write similar functions (e.g., reverse a string) without help?
-Ans:
+  ## Could you now write similar functions (e.g., reverse a string) without help?
+
+# Ans:
  Yes, I can
