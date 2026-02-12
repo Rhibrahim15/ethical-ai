@@ -12,4 +12,10 @@
 
 
 
-# Choose your lowest-rated skill and write 3 specific actions you'll take this week to improve it without relying on A
+# Choose your lowest-rated skill and write 3 specific actions you'll take this week to improve it without relying on AI.
+
+# Ans:
+
+ 1. I will try study and understand the basic system designs and architecture
+ 2. i will concentrate on learning data flow diagrams so that I can develop the thinking ability of how components interact with one another
+ 3. Taking time studying the system so that I can develop the system thinking and also compare multiple alternatives and solutions. 

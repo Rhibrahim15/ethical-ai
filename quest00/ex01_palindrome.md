@@ -219,14 +219,14 @@ Handles:
 
 # Ans:
  most of the problems need to be **understood**, so when you understand the problem **you got half of it answered**.
- I also learnt that breaking down the problem or writing a psedo code can help you write the code
+ I also learnt that **breaking down the problem or writing a psedo code** can help you write the code easily 
 
   ## How is your understanding different now?
 
 # Ans:
- You can use AI to learn, explore, and deepen your undertstanding. 
+ You can use AI to learn, explore, and deepen your undertstanding, but trying it or writing it yourself **without using AI** helps you develop a **problem solving skills and deep thinking.**
 
   ## Could you now write similar functions (e.g., reverse a string) without help?
 
 # Ans:
- Yes, I can
+ Yes, I can, because I do not rely solely on AI.
