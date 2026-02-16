@@ -15,4 +15,4 @@ I learn about new library by `studying its official documentary, watching Youtub
 
 # Reflection: Write one paragraph explaining how using AI fairly today prepares you for real-world challenges like these.
 
-Using AI fairly and using it as a learning amplifier not a code generator prepares me to be irreplaceable by AI and 
+Using AI fairly and using it as a learning amplifier not a code generator prepares me to be irreplaceable by AI and to think deeply about the logic behind the code, system architecture, and the concept of the programming language.
