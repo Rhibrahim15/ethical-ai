@@ -2,7 +2,7 @@
 
         -How have you used AI for coding so far?
 # Ans: 
-  I used AI to debug my code when I tried debugging it mysself several times and stucked there, or when I contacted my colleage and we can't find the solution. I also used it to dive in particular thing and explore many alternative ways for writing the . 
+  I used AI to debug my code when I tried debugging it mysself several times and stucked there, or when I contacted my colleage and we can't find the solution. I also used it to dive in particular thing and explore many alternative ways for writing the code.
 
         -Do you usually try problems yourself first?
 
@@ -18,7 +18,7 @@
         -What would happen if AI was unavailable during an exam or job test?
 
 # Ans: 
-   Nothing will happen, because I do not rely on it during exams or test, so, I can answer questoins asked by the intervview panels, explain my code even to the layman.
+   Nothing will happen, because I do not rely on it during exams or test, so, I can answer questions asked by the interview panels, and explain my code even to the layman.
 
 # 2. Identify your current pattern:
 

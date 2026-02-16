@@ -79,21 +79,27 @@ What edge cases might I miss?
 Are there better approaches?
 
 # Ans:
+ From what AI told me, I understand that:
  -The time complexity is O(n), the code iterates through half the string (length//2), hence it is moving in linear and the time complexity is linear.
  While the space complexity is O(1) because I am using the only few variables length and i.
+
+ -The edge cases I missed was case sensitivity, whitespace and punctuation, and empty string.
+
+ -There are better approaches but it depends on the value one needs, readability or robustness.
 
 # Step 3 - Reflection
 
    ## What did you learn from solving it before asking AI?
 
 # Ans:
- most of the problems need to be **understood**, so when you understand the problem **you got half of it answered**.
- I also learnt that **breaking down the problem or writing a psedo code** can help you write the code easily 
+ Solving by doing research and without relying on AI gives me confidence, sense of pride that I did it myself without generating from AI.
+ I realised that most of the problems need to be **understood**, so when you understand the problem **you got half of it answered**.
+ I also learnt that **breaking down the problem or writing a psedo code** can help you write the code easily. 
 
   ## How is your understanding different now?
 
 # Ans:
- You can use AI to learn, explore, and deepen your undertstanding, but trying it or writing it yourself **without using AI** helps you develop a **problem solving skills and deep thinking.**
+ You can use AI to learn, explore, and deepen your undertstanding, but trying it or writing it yourself **without using AI** helps you develop a **problem solving skills and deep thinking strategy.**
 
   ## Could you now write similar functions (e.g., reverse a string) without help?
 

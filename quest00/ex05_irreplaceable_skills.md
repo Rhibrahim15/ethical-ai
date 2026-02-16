@@ -12,7 +12,7 @@
 
 
 
-# Choose your lowest-rated skill and write 3 specific actions you'll take this week to improve it without relying on AI.
+## Choose your lowest-rated skill and write 3 specific actions you'll take this week to improve it without relying on AI.
 
 # Ans:
 

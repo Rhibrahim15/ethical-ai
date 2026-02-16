@@ -24,5 +24,5 @@
 
 
  **Halifa Rabiu Ibrahim**
-  *Fellow, Learn2Earn NG*
+   Fellow, Learn2Earn NG
      February 10, 2026
