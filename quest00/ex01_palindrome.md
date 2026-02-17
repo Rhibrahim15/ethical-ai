@@ -41,7 +41,17 @@ Step 1 - Do it yourself
 #  3: Test with examples like "racecar", "hello", and "A man a plan a canal Panama".
 
 # Ans: 
-  def main():
+def is_palindrome(string):
+
+    length = len(string)
+
+    for i in range(0, length//2):
+      if (string[i] != string[length -i-1]):
+        return False
+
+    return True
+
+def main():
 
     string1 = "racecar"
     print(is_palindrome(string1))
