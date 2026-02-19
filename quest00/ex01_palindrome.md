@@ -90,8 +90,8 @@ Are there better approaches?
 
 # Ans:
  From what AI told me, I understand that:
- -The time complexity is O(n), the code iterates through half the string (length//2), hence it is moving in linear and the time complexity is linear.
- While the space complexity is O(1) because I am using the only few variables length and i.
+ -The time complexity is linear O(n), the code iterates through half the string (length//2), hence it is moving in linear and the time complexity remains linear.
+ While the space complexity remains constant O(1) because I am using only few variables (length and i).
 
  -The edge cases I missed was case sensitivity, whitespace and punctuation, and empty string.
 

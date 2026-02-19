@@ -2,23 +2,23 @@
 
         -How have you used AI for coding so far?
 # Ans: 
-  I used AI to debug my code when I tried debugging it mysself several times and stucked there, or when I contacted my colleage and we can't find the solution. I also used it to dive in particular thing and explore many alternative ways for writing the code.
+  I used AI to debug my code when I tried debugging it mysself several times and stuck there, or when I contacted my colleague and we can't find the solution. I also used it to dive in particular thing and explore many alternative ways for writing the code.
 
         -Do you usually try problems yourself first?
 
 # Ans: 
-  Yes I do, I used to try solving the problems, debug my code, fix errors, understand the flows. I only use the AI when I stucked and cound't find the solution for long time, or even contact my colleage and still can't fix then, then I will use the AI fairly and I don't directly copied what it gives me and paste it, I use to reflect on it and think deeper.
+  Yes I do, I used to try solving the problems, debug my code, fix errors, understand the flows. I only use the AI when I stuck and cound't find the solution for long time, or even contact my colleage and still can't fix then, then I will use the AI fairly and I don't directly copied what it gives me and paste it, I use to reflect on it and think deeper.
 
         -Can you explain code you've submitted without AI's help?
 
 # Ans: 
-   Yes, I can, because I wrote it myself, why can't I explaint it?
+   Yes, I can, because I wrote it myself, I can explain it confidently.
 
 
         -What would happen if AI was unavailable during an exam or job test?
 
 # Ans: 
-   Nothing will happen, because I do not rely on it during exams or test, so, I can answer questions asked by the interview panels, and explain my code even to the layman.
+   I can answer what I know, because I do not rely on it during exams or test, so, I can answer questions asked by the interview panels, and explain my code even to a layman.
 
 # 2. Identify your current pattern:
 
